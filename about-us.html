@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | RoyalNest Interiors</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image img {
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-hover);
+        }
+
+        @media (max-width: 991px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><span class="brand-text">Royal<span>Nest</span></span></a>
+            <div class="menu-toggle" id="mobile-menu"><span class="bar"></span><span class="bar"></span><span
+                    class="bar"></span></div>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Design Gallery</a></li>
+                    <li class="nav-item dropdown"><a href="javascript:void(0)" class="nav-link">Services <i
+                                class="fa-solid fa-angle-down" style="font-size: 0.8rem; margin-left:4px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="modular-kitchen.html">Modular Kitchen</a></li>
+                            <li><a href="living-room.html">Living Room Designs</a></li>
+                            <li><a href="bedroom.html">Bedroom Designs</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="about-us.html" class="nav-link active">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Story</h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <span>/</span> <span class="text-gold">About Us</span>
+            </div>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <span class="hero-subtitle">The RoyalNest Vision</span>
+                    <h2 style="font-size: 2.5rem; margin-bottom: 25px;">Redefining Luxury Living Spaces Across India.
+                    </h2>
+                    <p style="margin-bottom: 20px; font-size: 1.1rem; color: var(--text-medium);">Founded by a team of
+                        visionary architects, RoyalNest Interiors was established with a singular mission: to make
+                        premium, customized interior design accessible, transparent, and effortlessly elegant.</p>
+                    <p style="margin-bottom: 30px; color: var(--text-medium);">We believe that your home should be a
+                        direct reflection of your personality and lifestyle. By combining world-class materials,
+                        cutting-edge 3D visualization technology, and unparalleled craftsmanship, we turn empty spaces
+                        into magnificent homes.</p>
+                    <a href="contact.html" class="btn btn-outline">Meet Our Designers</a>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="RoyalNest Design Team">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom" style="border-top: none; padding-top: 0; margin-top: 0;">
+                <p>&copy; 2026 RoyalNest Interiors. All Rights Reserved.</p>
+                <div class="footer-legal"><a href="#">Privacy Policy</a> <a href="#">Terms</a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

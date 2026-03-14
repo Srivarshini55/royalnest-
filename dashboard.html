@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RoyalNest Interiors: Premium Home Interior Design. Book a Free Consultation.">
+    <title>RoyalNest - Premium Home Interior Design</title>
+    <!-- Google Fonts: Playfair Display for headings and Lato for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="index.html" class="logo">
+                <span class="brand-text">Royal<span>Nest</span></span>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Design Gallery</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="javascript:void(0)" class="nav-link">Services <i class="fa-solid fa-angle-down"
+                                style="font-size: 0.8rem; margin-left:4px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="modular-kitchen.html">Modular Kitchen Designs</a></li>
+                            <li><a href="living-room.html">Living Room Designs</a></li>
+                            <li><a href="bedroom.html">Bedroom Designs</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="about-us.html" class="nav-link">About Us</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Background image -->
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Premium Interiors</span>
+                <h1 class="hero-title">Design Your Dream Home with RoyalNest Interiors</h1>
+                <p class="hero-desc">Experience the pinnacle of elegant living. We blend timeless aesthetics with modern
+                    functionality to create spaces that perfectly reflect your lifestyle.</p>
+                <a href="#consultation" class="btn btn-primary btn-large">Book Free Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Design Categories Sections -->
+    <section class="section" id="designs">
+        <div class="container">
+            <div class="section-header">
+                <h2>Popular Design Categories</h2>
+                <p>Explore our curated collections of masterful interior spaces crafted for modern elegant living.</p>
+            </div>
+
+            <div class="category-grid">
+                <!-- Kitchen -->
+                <a href="modular-kitchen.html" class="category-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Modular Kitchen Designs">
+                    </div>
+                    <div class="card-content">
+                        <h3>Modular Kitchen</h3>
+                        <p>Bespoke culinary spaces</p>
+                    </div>
+                </a>
+
+                <!-- Living Room -->
+                <a href="living-room.html" class="category-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1583847268964-b28ce8f30f65?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Living Room Designs">
+                    </div>
+                    <div class="card-content">
+                        <h3>Living Room</h3>
+                        <p>Elegant gathering areas</p>
+                    </div>
+                </a>
+
+                <!-- Bedroom -->
+                <a href="bedroom.html" class="category-card">
+                    <div class="card-image">
+                        <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                            alt="Bedroom Designs">
+                    </div>
+                    <div class="card-content">
+                        <h3>Bedroom</h3>
+                        <p>Tranquil private retreats</p>
+                    </div>
+                </a>
+            </div>
+
+            <div class="text-center mt-40">
+                <a href="gallery.html" class="btn btn-outline">View Full Gallery <i class="fa-solid fa-arrow-right"
+                        style="margin-left: 10px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section bg-light" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose RoyalNest</h2>
+                <p>We deliver an unparalleled interior design experience marked by transparency, premium quality, and
+                    personalized service.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-gem"></i></div>
+                    <h4>Premium Quality</h4>
+                    <p>We exclusively use high-end, sustainable materials to guarantee a luxurious finish that lasts a
+                        lifetime.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                    <h4>Bespoke Designs</h4>
+                    <p>Every project is a unique collaboration, resulting in tailored environments that reflect your
+                        individual taste.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-ranking-star"></i></div>
+                    <h4>Expert Architects</h4>
+                    <p>Our award-winning team seamlessly blends architectural integrity with cutting-edge interior
+                        aesthetics.</p>
+                </div>
+
+                <div class="feature-box">
+                    <div class="feature-icon"><i class="fa-solid fa-calendar-check"></i></div>
+                    <h4>End-to-End Execution</h4>
+                    <p>Enjoy a hassle-free journey from initial conceptualization to final, flawless installation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header" style="color:var(--bg-white)">
+                <h2 style="color:var(--bg-white)">What Our Clients Say</h2>
+                <p style="color:rgba(255,255,255,0.8)">Hear from homeowners who transformed their living spaces with us.
+                </p>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <i class="fa-solid fa-quote-right quote-icon"></i>
+                    <p class="testi-text">"RoyalNest completely exceeded our expectations. The attention to detail and
+                        the sheer elegance of the final design transformed our apartment into a luxurious haven."</p>
+                    <div class="testi-author">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Client 1" class="author-img">
+                        <div class="author-info">
+                            <h5>Priya Sharma</h5>
+                            <span>Mumbai</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <i class="fa-solid fa-quote-right quote-icon"></i>
+                    <p class="testi-text">"From the first consultation to the final handover, the team was incredibly
+                        professional. Our new living room is a masterpiece of modern design and comfort."</p>
+                    <div class="testi-author">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80"
+                            alt="Client 2" class="author-img">
+                        <div class="author-info">
+                            <h5>Rahul Verma</h5>
+                            <span>Bengaluru</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consultation Form Section -->
+    <section class="consultation-section" id="consultation">
+        <div class="container">
+            <div class="consultation-wrapper">
+                <div class="consultation-content">
+                    <span class="hero-subtitle" style="color:var(--primary-color)">Get Started</span>
+                    <h2>Ready to Elevate Your Space?</h2>
+                    <p style="margin-top:20px; color:#A0A0A0; font-size:1.1rem;">Schedule a complimentary consultation
+                        with our principal designers to discuss your vision, requirements, and get a tailored estimate.
+                    </p>
+
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 1800-ROYAL-NEST</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>design@royalnest.in</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Premium Experience Centres Across India</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="consultation-form-area bg-light">
+                    <h3 style="margin-bottom:30px; font-size:1.8rem;">Book Free Consultation</h3>
+                    <form id="consultation-form">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="+91 XXXX XXXXX" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100 btn-large">Request Consultation <i
+                                class="fa-solid fa-paper-plane" style="margin-left:8px;"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="brand-text">Royal<span class="text-gold">Nest</span></span>
+                    </a>
+                    <p>India's premier interior design firm, dedicated to crafting homes that exude sophisticated
+                        elegance, personalized charm, and modern luxury.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-houzz"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Design Portfolio</h4>
+                    <ul>
+                        <li><a href="modular-kitchen.html">Luxury Kitchens</a></li>
+                        <li><a href="living-room.html">Living Spaces</a></li>
+                        <li><a href="bedroom.html">Master Bedrooms</a></li>
+                        <li><a href="gallery.html">Full Design Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>RoyalNest</h4>
+                    <ul>
+                        <li><a href="about-us.html">Our Story</a></li>
+                        <li><a href="#about">Why Choose Us</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Experience Centres</h4>
+                    <ul>
+                        <li><a href="#">Mumbai - Worli</a></li>
+                        <li><a href="#">Bengaluru - Indiranagar</a></li>
+                        <li><a href="#">Delhi - Vasant Vihar</a></li>
+                        <li><a href="#">Hyderabad - Jubilee Hills</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 RoyalNest Interiors. All Rights Reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
